@@ -1,7 +1,7 @@
 """OpenCorporates scraper API: asyncio + httpx example.
 
 Runs DataGuru's OpenCorporates APIs and prints the JSON they return:
-  - OpenCorporates Company Details: $0.0022 per successful request ($2.20 per 1,000)
+  - OpenCorporates Company Details: $0.0008 per successful request ($0.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt

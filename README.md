@@ -2,13 +2,13 @@
 
 Scrape OpenCorporates with a JSON API. This repo has working Python examples for DataGuru's OpenCorporates scraper API: OpenCorporates Company Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0008 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## OpenCorporates APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [OpenCorporates Company Details](#opencorporates-company-details) | Get a company's OpenCorporates record, including number, status, type, jurisdiction, registered address, agent, industry codes, previous names, controlling and parent companies, subsidiaries, branches, control statements, trademarks, gazette notices and similarly named companies. | $0.0022 | [https://dataguru.cc/apis/opencorporates-company-details/](https://dataguru.cc/apis/opencorporates-company-details/) |
+| [OpenCorporates Company Details](#opencorporates-company-details) | Get a company's OpenCorporates record, including number, status, type, jurisdiction, registered address, agent, industry codes, previous names, controlling and parent companies, subsidiaries, branches, control statements, trademarks, gazette notices and similarly named companies. | $0.0008 | [https://dataguru.cc/apis/opencorporates-company-details/](https://dataguru.cc/apis/opencorporates-company-details/) |
 
 ## Quick start
 
@@ -43,7 +43,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a company's OpenCorporates record, including number, status, type, jurisdiction, registered address, agent, industry codes, previous names, controlling and parent companies, subsidiaries, branches, control statements, trademarks, gazette notices and similarly named companies.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opencorporates/companies/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0008 per successful request ($0.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/opencorporates-company-details/
 - Documentation: https://dataguru.cc/documentation/opencorporates-company-details/
