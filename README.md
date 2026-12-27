@@ -44,7 +44,7 @@ Get a company's OpenCorporates record, including number, status, type, jurisdict
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/opencorporates/companies/details`
 - Price: $0.0008 per successful request ($0.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/opencorporates-company-details/
 - Documentation: https://dataguru.cc/documentation/opencorporates-company-details/
 
